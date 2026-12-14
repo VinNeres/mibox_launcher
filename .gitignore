@@ -1,0 +1,11 @@
+# Saída da compilação
+build/
+*.apk
+*.idsig
+
+# Chave de assinatura: privada, nunca publique
+*.keystore
+*.jks
+
+# Backup dos APKs do launcher do Google: software proprietário, não pode ser redistribuído
+backup_launcher_google/
